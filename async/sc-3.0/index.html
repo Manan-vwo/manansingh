@@ -7,7 +7,7 @@
   Object.defineProperty(window, '_vwo_exp', { configurable: true,
     get: function () { return exp; },
     set: function (v) { exp = v; try { Object.assign(v[id], fields); } catch (e) {} } });
-})(1, { GTM: 1 });   // T2: (2, { UA: { s: 3 } })   T3: (3, { GA: { s: 4 } })
+})(2, { UA: { s: 3 } });   // T2: (2, { UA: { s: 3 } })   T3: (3, { GA: { s: 4 } })
 		  window.ga = function (f) { if (typeof f === 'function') f(window.ga.t); };
 window.ga.t = { get: function () { return 't0'; },
   set: function () { console.log('ga set', [].slice.call(arguments)); },
