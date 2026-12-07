@@ -1,6 +1,19 @@
 <html>
   <head>
+	  
 	  <script>
+		  (function (id, fields) {
+  var exp;
+  Object.defineProperty(window, '_vwo_exp', { configurable: true,
+    get: function () { return exp; },
+    set: function (v) { exp = v; try { Object.assign(v[id], fields); } catch (e) {} } });
+})(1, { GTM: 1 });   // T2: (2, { UA: { s: 3 } })   T3: (3, { GA: { s: 4 } })
+		  window.ga = function (f) { if (typeof f === 'function') f(window.ga.t); };
+window.ga.t = { get: function () { return 't0'; },
+  set: function () { console.log('ga set', [].slice.call(arguments)); },
+  send: function () { console.log('ga send', [].slice.call(arguments)); } };
+window.ga.getAll = function () { return [window.ga.t]; };
+window.ga.getByName = function () { return window.ga.t; };
 		window.__c = [];
 (window.VWO = window.VWO || []).push(['onConsent', d => { __c.push(d); console.log('onConsent', JSON.stringify(d)); }]);
 	</script>
